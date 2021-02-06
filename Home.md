@@ -1,6 +1,6 @@
 Game development while learning PICO-8 step by step.
 
-[[Playable demo (Shot)|https://emutyworks.github.io/LearningPICO-8/]]
+[[Playable demo (Shot)|https://emutyworks.github.io/LearningPICO-8/]] *Move: Cursor keys, Shot: Z or C  
 
 ## First Step
 https://github.com/emutyworks/Learning-PICO-8/blob/main/01_firststep/firststep.p8  
