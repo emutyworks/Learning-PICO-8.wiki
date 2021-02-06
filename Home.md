@@ -1,4 +1,4 @@
-Welcome to the Learning-PICO-8 wiki!
+Game development while learning PICO-8 step by step.
 
 ## First Step
 https://github.com/emutyworks/Learning-PICO-8/blob/main/01_firststep/firststep.p8  
