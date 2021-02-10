@@ -2,10 +2,10 @@ Game development while learning PICO-8 step by step.
 
 [[emutyworks.github.io wiki (PICO-8)|https://github.com/emutyworks/emutyworks.github.io/wiki/PICO%E2%80%908]]
 
-## 05. Collision 2 Shot (latest)
+## 06. AI Test 1 (latest)
 [[Playable demo|https://emutyworks.github.io/LearningPICO-8/]] *Move: Cursor keys, Shot: Z or C  
-https://github.com/emutyworks/Learning-PICO-8/blob/main/05_collision2_shot/collision2_shot.p8  
-![collision2_shot](https://github.com/emutyworks/Learning-PICO-8/blob/main/05_collision2_shot/collision2_shot.gif)
+https://github.com/emutyworks/Learning-PICO-8/blob/main/06_ai_test1/ai_test1.p8  
+![ai_test1](https://github.com/emutyworks/Learning-PICO-8/blob/main/06_ai_test1/ai_test1.gif)
 
 ## 01. First Step
 https://github.com/emutyworks/Learning-PICO-8/blob/main/01_firststep/firststep.p8  
@@ -22,3 +22,7 @@ https://github.com/emutyworks/Learning-PICO-8/blob/main/03_map/map.gif
 ## 04. Collision 1 Move
 https://github.com/emutyworks/Learning-PICO-8/blob/main/04_collision1_move/collision1_move.p8  
 https://github.com/emutyworks/Learning-PICO-8/blob/main/04_collision1_move/collision1_move.gif
+
+## 05. Collision 2 Shot
+https://github.com/emutyworks/Learning-PICO-8/blob/main/05_collision2_shot/collision2_shot.p8  
+https://github.com/emutyworks/Learning-PICO-8/blob/main/05_collision2_shot/collision2_shot.gif
