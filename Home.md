@@ -5,6 +5,7 @@ Game development while learning PICO-8 step by step.
 # Basic drawing program
 ## Line
 [[Demo|https://emutyworks.github.io/LearningPICO-8/line/]] *Move: Cursor keys  
+https://github.com/emutyworks/Learning-PICO-8/blob/main/line/line.p8  
 ![line](https://github.com/emutyworks/Learning-PICO-8/blob/main/line/line.png)  
 [[Bresenham's line algorithm|https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm]]  
 
