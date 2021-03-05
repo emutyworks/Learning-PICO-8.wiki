@@ -2,8 +2,15 @@ Game development while learning PICO-8 step by step.
 
 [[emutyworks.github.io wiki (PICO-8)|https://github.com/emutyworks/emutyworks.github.io/wiki/PICO%E2%80%908]]
 
+# Basic drawing program
+## Line
+[[Demo|https://emutyworks.github.io/LearningPICO-8/line/]] *Move: Cursor keys  
+![line](https://github.com/emutyworks/Learning-PICO-8/blob/main/line/line.png)  
+[[Bresenham's line algorithm|https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm]]  
+
+# Sample Game
 ## 07. Effect 1 (latest)
-[[Playable demo|https://emutyworks.github.io/LearningPICO-8/]] *Move: Cursor keys, Shot: Z or C  
+[[Demo|https://emutyworks.github.io/LearningPICO-8/]] *Move: Cursor keys, Shot: Z or C  
 https://github.com/emutyworks/Learning-PICO-8/blob/main/07_effect1/effect1.p8  
 ![effect1](https://github.com/emutyworks/Learning-PICO-8/blob/main/07_effect1/effect1.gif)
 
