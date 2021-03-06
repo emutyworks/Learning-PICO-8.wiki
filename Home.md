@@ -3,10 +3,14 @@ Game development while learning PICO-8 step by step.
 [emutyworks.github.io wiki (PICO-8)](https://github.com/emutyworks/emutyworks.github.io/wiki/PICO%E2%80%908)
 
 # Basic drawing program
-## Line
-[Demo](https://emutyworks.github.io/LearningPICO-8/line/) *Move: Cursor keys  
-[Source code](https://github.com/emutyworks/Learning-PICO-8/blob/main/line/line.p8)  
-![line](https://github.com/emutyworks/Learning-PICO-8/blob/main/line/line.png)  
+## Draw and rotate triangle
+[Demo](https://emutyworks.github.io/LearningPICO-8/triangle/) *Move: Cursor keys  
+[Source code](https://github.com/emutyworks/Learning-PICO-8/blob/main/triangle/triangle.p8)  
+[![Draw and rotate triangle.](https://img.youtube.com/vi/vEDJ83RwjQw/0.jpg)](https://www.youtube.com/watch?v=vEDJ83RwjQw)
+
+|Title|Demo|Source code|Screen capture|
+|---|---|---|---|
+|Line|[Link](https://emutyworks.github.io/LearningPICO-8/line/)|[Link](https://github.com/emutyworks/Learning-PICO-8/blob/main/line/line.p8)|[Link](https://github.com/emutyworks/Learning-PICO-8/blob/main/line/line.png)|  
 
 # Sample Game
 ## 07. Effect 1 (latest)
