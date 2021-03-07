@@ -9,6 +9,7 @@ Token Limit: 8192
 |6|local a=b,c=d|
 |1|a|
 |3|a=b|
+|3|a+=1|
 |3|a={}|
 |4|a={a}|
 |5|a={a,b}|
@@ -17,7 +18,10 @@ Token Limit: 8192
 |5|a[1]=1|
 |7|a[1]=b*2|
 |3|function _a() end|
+|2|a()|
+|3|a(x)|
 |4|function _a(a) end|
 |6|for i=1,9 do end|
 |7|for i=1,9,1 do end|
+|8|for k,v in pairs(l) do end|
 |8|if a<=b then c=1 end|
