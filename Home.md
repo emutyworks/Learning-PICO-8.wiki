@@ -7,7 +7,7 @@ Game development while learning PICO-8 step by step.
 [Demo](https://emutyworks.github.io/LearningPICO-8/triangle/) *Move: Cursor keys  
 [Source code](https://github.com/emutyworks/Learning-PICO-8/blob/main/triangle/triangle.p8) | 
 [Source code (optimisation)](https://github.com/emutyworks/Learning-PICO-8/blob/main/triangle/triangle_optimization.p8)  
-[![Draw and rotate triangle.](https://img.youtube.com/vi/vEDJ83RwjQw/0.jpg)](https://www.youtube.com/watch?v=vEDJ83RwjQw)
+[![Draw and rotate triangle.](https://img.youtube.com/vi/vtxzwUKt2_w/0.jpg)](https://www.youtube.com/watch?v=vtxzwUKt2_w)
 
 |Title|Demo|Source code|Screen capture|
 |---|---|---|---|
