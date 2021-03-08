@@ -5,23 +5,24 @@ Token Limit: 8192
 |1|local a|
 |2|local a,b|
 |3|local a=b|
-|5|local a=b*2|
+|5|local a=b*c|
 |6|local a=b,c=d|
 |1|a|
 |3|a=b|
-|3|a+=1|
+|3|a+=b|
+|4|a.b=c|
 |3|a={}|
 |4|a={a}|
 |5|a={a,b}|
 |6|a={{a,b}}|
-|5|a=b*2|
-|5|a[1]=1|
-|7|a[1]=b*2|
+|5|a=b*c|
+|5|a[b]=c|
+|7|a[b]=c*d|
 |3|function _a() end|
 |2|a()|
-|3|a(x)|
-|4|function _a(a) end|
-|6|for i=1,9 do end|
-|7|for i=1,9,1 do end|
-|8|for k,v in pairs(l) do end|
-|8|if a<=b then c=1 end|
+|3|a(b)|
+|4|function _a(b) end|
+|6|for a=b,c do end|
+|7|for a=b,c,d do end|
+|8|for a,b in pairs(c) do end|
+|8|if a<b then c=d end|
