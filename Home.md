@@ -1,6 +1,6 @@
 Game development while learning PICO-8 step by step.
 
-[emutyworks.github.io wiki (PICO-8)](https://github.com/emutyworks/emutyworks.github.io/wiki/PICO%E2%80%908)  
+[PICO-8 wiki (emutyworks)](https://github.com/emutyworks/emutyworks.github.io/wiki/PICO%E2%80%908)  
 
 # Basic drawing program
 ## Draw and rotate triangle
