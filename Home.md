@@ -11,7 +11,7 @@ Game development while learning PICO-8 step by step.
 
 |Title|Demo|Source code|Screen capture|
 |---|---|---|---|
-|Line|[Link](https://emutyworks.github.io/LearningPICO-8/line/)|[Link](https://github.com/emutyworks/Learning-PICO-8/blob/main/line/line.p8)|[Link](https://github.com/emutyworks/Learning-PICO-8/blob/main/line/line.png)|  
+|Line|[Link](https://emutyworks.github.io/LearningPICO-8/triangle/)|[Link](https://github.com/emutyworks/Learning-PICO-8/blob/main/triangle/triangle.p8)|[Link](https://github.com/emutyworks/Learning-PICO-8/blob/main/triangle/triangle.png)|  
 
 # Sample Game
 ## 07. Effect 1 (latest)
